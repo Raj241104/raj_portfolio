@@ -18,7 +18,6 @@ body{
     to{ transform:rotate(360deg); }
 }
 
-/* ===== Navbar ===== */
 header{
     position:fixed;
     top:0;
@@ -70,7 +69,7 @@ header{
     color:white;
 }
 
-/* ===== Home ===== */
+
 .home{
     min-height:100vh;
     display:flex;
@@ -164,7 +163,6 @@ header{
     transform:translateY(-4px);
 }
 
-/* ===== Section common ===== */
 section:not(.home){
     padding:90px 8%;
 }
@@ -176,7 +174,6 @@ section:not(.home){
     color:#38bdf8;
 }
 
-/* ===== About ===== */
 .about-content{
     max-width:850px;
     margin:0 auto;
@@ -216,7 +213,6 @@ section:not(.home){
     color:#cbd5e1;
 }
 
-/* ===== Education Timeline ===== */
 .timeline{
     max-width:750px;
     margin:0 auto;
@@ -274,7 +270,6 @@ section:not(.home){
     font-weight:600;
 }
 
-/* ===== Skills ===== */
 .skills-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
@@ -313,7 +308,6 @@ section:not(.home){
     color:#cbd5e1;
 }
 
-/* ===== Projects ===== */
 .projects-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
@@ -353,7 +347,6 @@ section:not(.home){
     color:#e2e8f0;
 }
 
-/* ===== Internship ===== */
 .internship-card{
     max-width:750px;
     margin:0 auto;
@@ -380,7 +373,7 @@ section:not(.home){
     margin-bottom:8px;
 }
 
-/* ===== Certificates ===== */
+
 .cert-grid{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
@@ -407,7 +400,7 @@ section:not(.home){
     font-size:13px;
     color:#38bdf8;
 }
-/* ===== Resume ===== */
+
 
 .resume{
     padding:90px 8%;
@@ -446,7 +439,7 @@ section:not(.home){
     flex-wrap:wrap;
 }
 
-/* ===== Contact ===== */
+
 .contact-content{
     display:flex;
     justify-content:center;
@@ -523,7 +516,7 @@ footer{
     color:#94a3b8;
 }
 
-/* ===== Responsive ===== */
+
 @media(max-width:768px){
 
     .nav-links{

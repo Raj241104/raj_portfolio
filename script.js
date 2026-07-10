@@ -5,7 +5,6 @@ AOS.init({
     offset: 80
 });
 
-// ===== Mobile Menu Toggle =====
 const menuBtn = document.querySelector('.menu-btn');
 const navLinks = document.querySelector('.nav-links');
 
@@ -13,14 +12,12 @@ menuBtn.addEventListener('click', () => {
     navLinks.classList.toggle('active');
 });
 
-// Close menu when a link is clicked (mobile)
 document.querySelectorAll('.nav-links a').forEach(link => {
     link.addEventListener('click', () => {
         navLinks.classList.remove('active');
     });
 });
 
-// ===== Typed.js (Hero Section) =====
 if (document.getElementById('typed-text')) {
     new Typed('#typed-text', {
         strings: [
@@ -36,7 +33,6 @@ if (document.getElementById('typed-text')) {
     });
 }
 
-// ===== Contact Form (Demo Submit) =====
 const contactForm = document.getElementById('contactForm');
 const successMsg = document.getElementById('successMsg');
 
@@ -53,13 +49,11 @@ if (contactForm) {
     });
 }
 
-// ===== Footer Year =====
 const footerYear = document.getElementById('footerYear');
 if (footerYear) {
     footerYear.textContent = `© ${new Date().getFullYear()} Raj Dubal. All Rights Reserved.`;
 }
 
-// ===== Navbar background on scroll (optional polish) =====
 window.addEventListener('scroll', () => {
     const header = document.querySelector('header');
     if (window.scrollY > 50) {
